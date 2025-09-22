@@ -1,6 +1,6 @@
-# Name: Your Name or Group name
-# Email: email address(es)
-# Sample Makefile
+# Name: Itay Volk
+# Email: ivolk@scu.edu
+# triangle Makefile
 
 
 # This is a Gnu compatible Makefile.  You can read the documentation online by searching Gnu Make
@@ -18,13 +18,13 @@ CFLAGS=${OPT}
 	$(CXX) -c $(CXXFLAGS) $<
 
 
-SRCS=sample.cxx samplemain.cxx
+SRCS=triangle.cxx trianglemain.cxx
 OBJS=$(SRCS:.cxx=.o)
-ALL=coen_sample
+ALL=coen_triangle
 
 all: $(ALL)
 
-coen_sample:	$(OBJS)
+coen_triangle:	$(OBJS)
 	$(CXX) -o $@ $(CXXFLAGS) $+
 
 clean:
@@ -39,5 +39,5 @@ depend: $(SRCS)
 	/bin/mv -f $$TMP Makefile
 
 # DEPENDENTS
-sample.o: sample.cxx sample.h
-samplemain.o: samplemain.cxx sample.h
+triangle.o: triangle.cxx triangle.h
+trianglemain.o: trianglemain.cxx triangle.h
