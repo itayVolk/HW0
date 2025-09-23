@@ -1,6 +1,6 @@
 /*
- * Name: Your Name or Group name
- * Email: email address(es)
+ * Name: Itay Volk
+ * Email: ivolk@scu.edu
  *
  * This is where you test your code.  As automated as possilbe (I encourage feeding data to
  * the program like "a.out << data" so that you can test many different data sets.
@@ -18,6 +18,6 @@ int main(void) {
 	// whatever output
 	cout << "My name is XXX YYY.  This is sample." << endl;
 	cout << "Value of s.x is " << s.x << endl;
-	
+	s.SumTo(20);
 	return 0;
 }
